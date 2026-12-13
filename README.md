@@ -1,5 +1,7 @@
 # Retail Profit Stack
 
+It is part of the [D8Loop Data Engineering Projects](https://www.d8loop.com/modules/knowledge-corner/data-engineering-projects) series, in the **AI integration in Data Engineering** category. The full walkthrough is on the [project page](https://www.d8loop.com/modules/knowledge-corner/data-engineering-projects/retail-profit-stack).
+
 **A hands-on AI data engineering project.** Build the data system behind one business question, layer by layer, and learn where AI helps and where code must decide.
 
 > Which products and categories generated the most contribution profit last month, what changed, and how confident should I be in those numbers?
